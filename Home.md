@@ -14,6 +14,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 | batch | 배치 |
 | deep learning | 딥 러닝 |
 | layer | 층 |
+| loss | 손실 |
 | model | 모델 |
 
 ## 용어표 - 기타
