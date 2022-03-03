@@ -11,6 +11,9 @@ keras-team/keras-io 프로젝트 한글 번역.
 
 | 영어 | 한국어 |
 | -- | -- |
+| batch | 배치 |
+| layer | 층 |
+| model | 모델 |
 
 ## 용어표 - 기타
 
