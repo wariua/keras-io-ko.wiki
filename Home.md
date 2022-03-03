@@ -12,6 +12,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 | 영어 | 한국어 |
 | -- | -- |
 | batch | 배치 |
+| deep learning | 딥 러닝 |
 | layer | 층 |
 | model | 모델 |
 
