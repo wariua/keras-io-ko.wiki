@@ -13,9 +13,13 @@ keras-team/keras-io 프로젝트 한글 번역.
 | -- | -- |
 | batch | 배치 |
 | deep learning | 딥 러닝 |
+| gradient | 경사 |
+| hyperparameter | 하이퍼파라미터 |
 | layer | 층 |
 | loss | 손실 |
 | model | 모델 |
+| neural network | 신경망 |
+| weight | 가중치 |
 
 ## 용어표 - 기타
 
