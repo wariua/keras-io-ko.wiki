@@ -12,13 +12,26 @@ keras-team/keras-io 프로젝트 한글 번역.
 | 영어 | 한국어 |
 | -- | -- |
 | batch | 배치 |
+| convolution | 합성곱 |
 | deep learning | 딥 러닝 |
+| epoch | 에포크 |
+| evaluate | 평가 |
+| feature | 피처 |
 | gradient | 경사 |
 | hyperparameter | 하이퍼파라미터 |
+| inference | 추론 |
 | layer | 층 |
 | loss | 손실 |
+| metric | 지표 |
 | model | 모델 |
 | neural network | 신경망 |
+| normalize | 정규화 |
+| predict | 예측 |
+| preprocess | 전처리 |
+| regularize | 정칙화 |
+| sample | 표본 |
+| stateful | 상태형 |
+| stateless | 무상태형 |
 | weight | 가중치 |
 
 ## 용어표 - 기타
