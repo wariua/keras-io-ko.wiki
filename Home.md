@@ -22,19 +22,20 @@ keras-team/keras-io 프로젝트 한글 번역.
 | inference | 추론 |
 | layer | 층 |
 | loss | 손실 |
-| metric | 지표 |
 | model | 모델 |
 | neural network | 신경망 |
 | normalize | 정규화 |
 | predict | 예측 |
 | preprocess | 전처리 |
 | regularize | 정칙화 |
-| sample | 표본 |
 | stateful | 상태형 |
 | stateless | 무상태형 |
+| timestep | 단계 |
 | weight | 가중치 |
 
 ## 용어표 - 기타
 
 | 영어 | 한국어 |
 | -- | -- |
+| metrics | 지표 |
+| sample | 표본 |
