@@ -31,6 +31,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 | stateful | 상태형 |
 | stateless | 무상태형 |
 | timestep | 단계 |
+| transfer learning | 전이 학습 |
 | weight | 가중치 |
 
 ## 용어표 - 기타
