@@ -12,11 +12,14 @@ keras-team/keras-io 프로젝트 한글 번역.
 | 영어 | 한국어 |
 | -- | -- |
 | batch | 배치 |
+| bias | 편향 |
 | convolution | 합성곱 |
 | deep learning | 딥 러닝 |
+| discriminator | 판별자 |
 | epoch | 에포크 |
 | evaluate | 평가 |
 | feature | 피처 |
+| generator | 생성자 |
 | gradient | 경사 |
 | hyperparameter | 하이퍼파라미터 |
 | inference | 추론 |
@@ -38,5 +41,6 @@ keras-team/keras-io 프로젝트 한글 번역.
 
 | 영어 | 한국어 |
 | -- | -- |
+| freeze | 고정 |
 | metrics | 지표 |
 | sample | 표본 |
