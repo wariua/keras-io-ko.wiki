@@ -11,6 +11,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 
 | 영어 | 한국어 |
 | -- | -- |
+| backpropagation | 역전파 |
 | batch | 배치 |
 | bias | 편향 |
 | convolution | 합성곱 |
