@@ -4,7 +4,9 @@ keras-team/keras-io 프로젝트 한글 번역.
 
 | 영어 | 한국어 |
 | -- | -- |
+| Functional API | 함수형 API |
 | Keras | 케라스 |
+| Sequential API | 순차형 API |
 | TensorFlow | 텐서플로 |
 
 ## 용어표 - 신경망
