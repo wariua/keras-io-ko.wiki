@@ -29,8 +29,10 @@ keras-team/keras-io 프로젝트 한글 번역.
 | layer | 층 |
 | loss | 손실 |
 | model | 모델 |
+| multi-hot | 멀티핫 |
 | neural network | 신경망 |
 | normalize | 정규화 |
+| one-hot | 원핫 |
 | predict | 예측 |
 | preprocess | 전처리 |
 | regularize | 정칙화 |
