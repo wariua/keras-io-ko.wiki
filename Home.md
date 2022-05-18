@@ -25,6 +25,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 | feature | 피처 |
 | generator | 생성자 |
 | gradient | 경사 |
+| hypernetwork | 하이퍼네트워크 |
 | hyperparameter | 하이퍼파라미터 |
 | inference | 추론 |
 | layer | 층 |
