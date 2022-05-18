@@ -13,6 +13,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 
 | 영어 | 한국어 |
 | -- | -- |
+| autoencoder | 오토인코더 |
 | backpropagation | 역전파 |
 | batch | 배치 |
 | bias | 편향 |
@@ -27,6 +28,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 | hyperparameter | 하이퍼파라미터 |
 | inference | 추론 |
 | layer | 층 |
+| learning rate | 학습률 |
 | loss | 손실 |
 | model | 모델 |
 | multi-hot | 멀티핫 |
@@ -39,8 +41,10 @@ keras-team/keras-io 프로젝트 한글 번역.
 | regularize | 정칙화 |
 | stateful | 상태형 |
 | stateless | 무상태형 |
+| supervised | 지도 |
 | timestep | 단계 |
 | transfer learning | 전이 학습 |
+| variational autoencoder | 변분 오토인코더 |
 | weight | 가중치 |
 
 ## 용어표 - 기타
