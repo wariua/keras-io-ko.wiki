@@ -56,5 +56,4 @@ keras-team/keras-io 프로젝트 한글 번역.
 | freeze | 고정 |
 | logistic | 로지스틱 |
 | metrics | 지표 |
-| optimizer | 최적화기 |
 | sample | 표본 |
