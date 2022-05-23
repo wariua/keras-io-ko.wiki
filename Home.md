@@ -39,7 +39,9 @@ keras-team/keras-io 프로젝트 한글 번역.
 | pooling | 풀링 |
 | predict | 예측 |
 | preprocess | 전처리 |
+| pruning | 가지치기 |
 | regularize | 정칙화 |
+| segmentation | 분할 |
 | stateful | 상태형 |
 | stateless | 무상태형 |
 | supervised | 지도 |
