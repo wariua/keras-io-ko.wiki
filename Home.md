@@ -13,6 +13,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 
 | 영어 | 한국어 |
 | -- | -- |
+| activation | 활성 |
 | autoencoder | 오토인코더 |
 | backpropagation | 역전파 |
 | batch | 배치 |
@@ -30,6 +31,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 | inference | 추론 |
 | layer | 층 |
 | learning rate | 학습률 |
+| logit | 로짓 |
 | loss | 손실 |
 | model | 모델 |
 | multi-hot | 멀티핫 |
@@ -40,6 +42,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 | predict | 예측 |
 | preprocess | 전처리 |
 | pruning | 가지치기 |
+| recurrent | 순환 |
 | regularize | 정칙화 |
 | segmentation | 분할 |
 | stateful | 상태형 |
