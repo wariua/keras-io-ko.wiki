@@ -45,6 +45,8 @@ keras-team/keras-io 프로젝트 한글 번역.
 | recurrent | 순환 |
 | regularize | 정칙화 |
 | segmentation | 분할 |
+| sigmoid | 시그모이드 |
+| softmax | 소프트맥스 |
 | stateful | 상태형 |
 | stateless | 무상태형 |
 | supervised | 지도 |
