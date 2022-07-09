@@ -44,6 +44,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 | pruning | 가지치기 |
 | recurrent | 순환 |
 | regularize | 정칙화 |
+| residual | 잔여 |
 | segmentation | 분할 |
 | sigmoid | 시그모이드 |
 | softmax | 소프트맥스 |
