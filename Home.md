@@ -63,5 +63,6 @@ keras-team/keras-io 프로젝트 한글 번역.
 | end-to-end | 전구간 |
 | freeze | 고정 |
 | logistic | 로지스틱 |
+| mean squared error | 평균 제곱 오차 |
 | metrics | 지표 |
 | sample | 표본 |
