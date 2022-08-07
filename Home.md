@@ -38,6 +38,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 | neural network | 신경망 |
 | normalize | 정규화 |
 | one-hot | 원핫 |
+| overfit | 과적합 |
 | pooling | 풀링 |
 | predict | 예측 |
 | preprocess | 전처리 |
