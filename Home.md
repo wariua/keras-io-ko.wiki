@@ -59,6 +59,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 | supervised | 지도 |
 | timestep | 단계 |
 | transfer learning | 전이 학습 |
+| validation | 검사 |
 | variational autoencoder | 변분 오토인코더 |
 | weight | 가중치 |
 
