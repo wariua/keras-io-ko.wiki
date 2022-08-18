@@ -9,7 +9,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 | Sequential API | 순차형 API |
 | TensorFlow | 텐서플로 |
 
-## 용어표 - 신경망
+## 용어표 - 신경망, 통계
 
 | 영어 | 한국어 |
 | -- | -- |
@@ -19,6 +19,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 | batch | 배치 |
 | bias | 편향 |
 | convolution | 합성곱 |
+| cross entropy | 교차 엔트로피 |
 | deep learning | 딥 러닝 |
 | discriminator | 판별자 |
 | epoch | 에포크 |
@@ -31,8 +32,11 @@ keras-team/keras-io 프로젝트 한글 번역.
 | inference | 추론 |
 | layer | 층 |
 | learning rate | 학습률 |
+| logistic | 로지스틱 |
 | logit | 로짓 |
 | loss | 손실 |
+| mean squared error | 평균 제곱 오차 |
+| metrics | 지표 |
 | model | 모델 |
 | multi-hot | 멀티핫 |
 | neural network | 신경망 |
@@ -46,6 +50,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 | recurrent | 순환 |
 | regularize | 정칙화 |
 | residual | 잔여 |
+| sample | 표본 |
 | segmentation | 분할 |
 | sigmoid | 시그모이드 |
 | softmax | 소프트맥스 |
@@ -63,7 +68,3 @@ keras-team/keras-io 프로젝트 한글 번역.
 | -- | -- |
 | end-to-end | 전구간 |
 | freeze | 고정 |
-| logistic | 로지스틱 |
-| mean squared error | 평균 제곱 오차 |
-| metrics | 지표 |
-| sample | 표본 |
