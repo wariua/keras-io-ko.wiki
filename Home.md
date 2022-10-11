@@ -26,7 +26,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 | evaluate | 평가 |
 | feature | 피처 |
 | generator | 생성자 |
-| Generative Adversarial Network | 생성적 대립 신경망 |
+| generative adversarial network | 생성적 대립 신경망 |
 | gradient | 경사 |
 | hypernetwork | 하이퍼네트워크 |
 | hyperparameter | 하이퍼파라미터 |
