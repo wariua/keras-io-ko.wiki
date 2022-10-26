@@ -22,6 +22,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 | cross entropy | 교차 엔트로피 |
 | deep learning | 딥 러닝 |
 | discriminator | 판별자 |
+| dropout | 드롭아웃 |
 | epoch | 에포크 |
 | evaluate | 평가 |
 | feature | 피처 |
