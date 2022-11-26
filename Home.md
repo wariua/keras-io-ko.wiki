@@ -23,6 +23,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 | deep learning | 딥 러닝 |
 | discriminator | 판별자 |
 | dropout | 드롭아웃 |
+| embedding | 임베딩 |
 | epoch | 에포크 |
 | evaluate | 평가 |
 | feature | 피처 |
