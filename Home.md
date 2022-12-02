@@ -27,6 +27,7 @@ keras-team/keras-io 프로젝트 한글 번역.
 | epoch | 에포크 |
 | evaluate | 평가 |
 | feature | 피처 |
+| forward pass | 순방향 전달, 진행 |
 | generator | 생성자 |
 | generative adversarial network | 생성적 대립 신경망 |
 | gradient | 경사 |
